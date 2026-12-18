@@ -1,5 +1,7 @@
 # S6TM Stereo Dev 1
 
+*2026-04-13 - 2026-04-15*
+
 ESP32S3 based stereo audio developement board with oled display
 
 ## IC List
@@ -11,6 +13,10 @@ ESP32S3 based stereo audio developement board with oled display
 - TLV320AIC (CODEC)
 - TPA3116D2 (2x 30W audio amplifier)
 - TPA3116D2 (OLED display)
+
+## Related repositories
+
+- [Galacs/s6tm-test-fw-1](https://github.com/Galacs/s6tm-test-fw-1) (firmware for this board)
 
 ## Top preview
 
